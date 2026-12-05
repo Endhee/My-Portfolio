@@ -50,7 +50,7 @@ export function renderHero() {
           <div class="relative w-64 h-80 md:w-80 md:h-[420px] rounded-t-full rounded-b-3xl overflow-hidden shadow-xl">
 
             <img
-              src="/images/profile.jpg"
+              src="${import.meta.env.BASE_URL}images/profile.jpg"
               alt="Portrait of Ndayeobong Obot"
               class="absolute inset-0 block w-full h-full object-cover object-center"
             />

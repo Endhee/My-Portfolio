@@ -88,7 +88,7 @@ export function renderProjects() {
   <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-7 bg-[#D6A078]">
 
   <img
-    src="/images/birthday.png"
+    src="${import.meta.env.BASE_URL}images/birthday.png"
     alt="The 32nd Floor interactive birthday website"
     class="w-full h-full object-cover object-top scale-[1.12] transition-transform duration-500 group-hover:scale-[1.16]"
   />
@@ -135,7 +135,7 @@ export function renderProjects() {
   <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-7 bg-[#E6D5C4]">
 
     <img
-      src="/images/restaurant.png"
+      src="${import.meta.env.BASE_URL}images/restaurant.png"
       alt="Urban Bite restaurant food menu featuring pizza, burgers and pancakes"
       class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
     />
